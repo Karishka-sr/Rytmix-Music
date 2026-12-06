@@ -1,14 +1,9 @@
 # Copyright & Authorship
 
 **© 2026 Karishka-sr** — автор и правообладатель всей музыки в этом репозитории.
-All music in this repository is **© 2026 Karishka-sr** (author & copyright holder).
+**Автор лицензии:** Karishka-sr — «Karishka-sr Music License 1.0» (см. [LICENSE](LICENSE)).
 
-## Лицензия
-Произведения лицензированы на условиях **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** — см. [LICENSE](LICENSE).
-- **Attribution / Атрибуция:** обязательно указывать автора — Karishka-sr.
-- **NonCommercial / Некоммерчески:** коммерческое использование запрещено.
-- **NoDerivatives / Без производных:** запрещено ремиксовать, изменять и создавать производные.
-Human-readable: https://creativecommons.org/licenses/by-nc-nd/4.0/
-
-## Целостность
-SHA-256 каждого файла — в `AUTHORSHIP.txt` / `SHA256SUMS.txt` внутри архивов релизов.
+## Условия (кратко)
+- **Можно:** скачивать, слушать в личных целях, делиться НЕИЗМЕНЁННЫМИ копиями с указанием автора.
+- **Нельзя:** изменять/ремиксовать/производные; коммерческое использование; загрузка на стриминги/Content ID; удаление данных об авторе; обучение ИИ.
+Лицензируются только неизменённые копии. SHA-256 каждого файла — в `AUTHORSHIP.txt` / `SHA256SUMS.txt` внутри архивов.
